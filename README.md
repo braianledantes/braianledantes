@@ -49,8 +49,6 @@ braian ledantes — desarrollador de software
 | [inta-calculadora](https://github.com/braianledantes/inta-calculadora) | Visualizador de costos de prácticas sanitarias, fertilización y maquinaria agrícola en la Norpatagonia | React · Vite · Tailwind · Recharts |
 | [nest-blog](https://github.com/braianledantes/nest-blog) | API de blog | NestJS · TypeScript |
 
-> Los proyectos sin link a GitHub son privados.
-
 <div align="center">
 
 ```
