@@ -45,7 +45,7 @@ braian ledantes — desarrollador de software
 | **[CoreCash](https://corecash.nibra.dev)** | App web de finanzas personales: presupuestos por categoría, movimientos, planes de cuotas y dashboard mensual | .NET 10 · Blazor · EF Core · PostgreSQL · Aspire |
 | **[Pato Sunset](https://lapatoexclusive.com)** | Tienda online de [@la_pato_gr](https://www.instagram.com/la_pato_gr/), atelier de indumentaria de General Roca: catálogo, pedidos a medida y pagos con Mercado Pago | ASP.NET Core · Blazor · PostgreSQL |
 | **[Tickealo](https://tickealo.nibra.dev)** | Plataforma de venta de entradas para eventos, con web, app móvil y API. Proyecto final de la Tecnicatura en Desarrollo Web (UNCo) | React · Tailwind · Mercado Pago · Google Maps |
-| **Patagonia Preventa** | App Android para preventistas: pedidos y cobranzas sin conexión, sincronización con varias distribuidoras, facturación y PDFs | Kotlin · Android · Expo |
+| **Patagonia Preventa** | App Android para preventistas: pedidos y cobranzas sin conexión, sincronización con varias distribuidoras, facturación y PDFs | Kotlin · Android · Room · Retrofit · Hilt |
 | [inta-calculadora](https://github.com/braianledantes/inta-calculadora) | Visualizador de costos de prácticas sanitarias, fertilización y maquinaria agrícola en la Norpatagonia | JavaScript |
 | [nest-blog](https://github.com/braianledantes/nest-blog) | API de blog | NestJS · TypeScript |
 
