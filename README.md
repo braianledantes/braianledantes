@@ -8,6 +8,7 @@ braian ledantes — desarrollador de software
 ```
 
 [![nibra.dev](https://img.shields.io/badge/nibra.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nibra.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/braianledantes)
 [![Instagram](https://img.shields.io/badge/@braianledantes-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/braianledantes)
 [![Email](https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:braianledantes@gmail.com)
 
